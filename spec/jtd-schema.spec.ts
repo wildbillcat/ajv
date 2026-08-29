@@ -8,7 +8,7 @@ import * as jtdInvalidSchemasTests from "./json-typedef-spec/tests/invalid_schem
 // tests from https://github.com/nst/JSONTestSuite
 import * as jsonParseTests from "./json_parse_tests.json"
 import * as assert from "assert"
-import AjvPack from "../dist/standalone/instance"
+import AjvPack from "./ajv_pack"
 
 interface TestCase {
   schema: SchemaObject

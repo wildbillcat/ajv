@@ -1,6 +1,6 @@
-import Ajv, {AnySchema, AnyValidateFunction, ErrorObject} from "../core"
-import standaloneCode from "."
-import * as requireFromString from "require-from-string"
+import Ajv, {AnySchema, AnyValidateFunction, ErrorObject} from "../dist/core"
+import standaloneCode from "../dist/standalone"
+import requireFromString from "./requireFromString"
 
 export default class AjvPack {
   errors?: ErrorObject[] | null // errors from the last validation

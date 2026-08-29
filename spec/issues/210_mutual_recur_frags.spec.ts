@@ -1,5 +1,5 @@
 import type AjvCore from "../../dist/core"
-import type AjvPack from "../../dist/standalone/instance"
+import type AjvPack from "../ajv_pack"
 import {getStandalone} from "../ajv_standalone"
 import _Ajv from "../ajv"
 import chai from "../chai"

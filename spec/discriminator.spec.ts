@@ -1,5 +1,5 @@
 import type Ajv from ".."
-import type AjvPack from "../dist/standalone/instance"
+import type AjvPack from "./ajv_pack"
 import type AjvCore from "../dist/core"
 import type {SchemaObject} from ".."
 import _Ajv from "./ajv"
